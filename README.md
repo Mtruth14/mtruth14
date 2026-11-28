@@ -116,7 +116,7 @@ J'accorde une importance particulière à la qualité du code, aux tests, à la 
 |---|---|---|---|
 | [Call Me Maybe](https://github.com/mtruth14/call-me-maybe) | Appel de fonctions par LLM : génération de JSON conforme à un schéma via décodage contraint ; moteur de grammaire NFA et tokenizer développés de zéro. | Python · Pydantic · mypy --strict | ✅ Validé + bonus |
 | [Codexion](https://github.com/mtruth14/Codexion) | Simulation concurrente de codeurs avec ordonnancement EDF/FIFO, min-heap, threads et mutex. | C · Threads · Mutex | 🔄 En cours |
-| [Fly-in](https://github.com/mtruth14/fly-in) | Routage d'une flotte de drones dans un graphe 2D avec contraintes de capacité et gestion des conflits. | Python · Raylib · POO | 🔄 En cours |
+| [Fly-in](https://github.com/mtruth14/fly-in) | Routage d'une flotte de drones dans un graphe 2D avec contraintes de capacité et gestion des conflits. | Python · Raylib · POO | ✅ Validé  |
 
 ### Examens 42
 
