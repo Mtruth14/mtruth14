@@ -56,17 +56,17 @@ J'accorde une importance particulière à la qualité du code, aux tests, à la 
 
 ---
 
-# 🧑‍💻 1. École 42 — Core Curriculum
+# 🧑‍💻 1. École 42  `Core Curriculum`
 
 Les projets de 42 me permettent de développer mes compétences en programmation, algorithmique, gestion de la mémoire, systèmes, programmation concurrente et résolution de problèmes.
 
-## Milestone 0 — Programmation en C
+## Milestone 0 | Programmation en C
 
 | Projet | Présentation | Technologies | État |
 |---|---|---|---|
 | [libft](https://github.com/mtruth14/libft) | Création d'une bibliothèque C personnelle : manipulation de chaînes, mémoire et listes chaînées. | C · Makefile · Pointeurs | ✅ Validé |
 
-## Milestone 1 — Algorithmique et programmation système
+## Milestone 1 | Algorithmique et programmation système
 
 | Projet | Présentation | Technologies | État |
 |---|---|---|---|
@@ -74,7 +74,7 @@ Les projets de 42 me permettent de développer mes compétences en programmation
 | [Get Next Line](https://github.com/mtruth14/get_next_line) | Lecture d'un fichier ou de l'entrée standard ligne par ligne, avec gestion des buffers et des descripteurs. | C · File descriptors | ✅ Validé + bonus |
 | [push_swap](https://github.com/mtruth14/push_swap) | Tri d'une pile d'entiers avec un ensemble d'opérations limité et optimisation du nombre de coups. | C · Algorithmes de tri | ✅ Validé + bonus |
 
-## Milestone 2 — Systèmes et Python avancé
+## Milestone 2 | Systèmes et Python avancé
 
 | Projet | Présentation | Technologies | État |
 |---|---|---|---|
@@ -99,7 +99,7 @@ Série de projets pratiques permettant d'approfondir progressivement Python, des
 | [Python Module 09](https://github.com/mtruth14/Python-Module-09) | Validation de données avec Pydantic et modèles imbriqués. | Python · Pydantic | ✅ Validé |
 | [Python Module 10](https://github.com/mtruth14/Python-Module-10) | Programmation fonctionnelle, fonctions d'ordre supérieur, décorateurs et lambdas. | Python · Décorateurs · Lambda | ✅ Validé |
 
-## Milestone 3 — Algorithmique avancée et programmation concurrente
+## Milestone 3 | Algorithmique avancée et programmation concurrente
 
 | Projet | Présentation | Technologies | État |
 |---|---|---|---|
@@ -113,7 +113,7 @@ Série de projets pratiques permettant d'approfondir progressivement Python, des
 |---|---|---|---|
 | [Exam Rank 02](https://github.com/mtruth14/Exam-Rank-02) | Exercices pratiques de programmation et algorithmique. | C | ✅ Terminé |
 | [Exam Rank 03](https://github.com/mtruth14/Exam-Rank-03) | Exercices pratiques de programmation et algorithmique. | Python | ✅ Terminé |
-
+| [Exam Rank 04](https://github.com/mtruth14/Exam-Rank-04) | Exercices pratiques de programmation et algorithmique. | Python | |
 ---
 
 # 🎓 2. Formations et certifications
@@ -264,7 +264,7 @@ Projet consacré à la détection de manipulations d'images et à la localisatio
 
 <div align="center">
 
-### Construire, apprendre et améliorer — un projet à la fois.
+### Construire, apprendre et améliorer un projet à la fois.
 
 *Apprendre par la pratique. Transformer les idées en solutions.*
 
