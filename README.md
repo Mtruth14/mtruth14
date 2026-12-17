@@ -104,7 +104,7 @@ Série de projets pratiques permettant d'approfondir progressivement Python, des
 | Projet | Présentation | Technologies | État |
 |---|---|---|---|
 | [Call Me Maybe](https://github.com/mtruth14/Call-Me-Maybe) | Appel de fonctions par LLM : génération de JSON conforme à un schéma via décodage contraint ; moteur de grammaire NFA et tokenizer développés de zéro. | Python · Pydantic · mypy --strict | ✅ Validé + bonus |
-| Codexion | Simulation concurrente de codeurs avec ordonnancement EDF/FIFO, min-heap, threads et mutex. | C · Threads · Mutex | 🔄 En cours |
+| Codexion | Simulation concurrente de codeurs avec ordonnancement EDF/FIFO, min-heap, threads et mutex. | C · Threads · Mutex |✅ Validé |
 | [Fly-in](https://github.com/mtruth14/Fly-in) | Routage d'une flotte de drones dans un graphe de zones connectées avec contraintes de capacité et gestion des conflits. | Python · Algorithmique · Graphes | ✅ Validé |
 
 ### Examens 42
