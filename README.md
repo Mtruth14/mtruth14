@@ -31,7 +31,7 @@
 ## 📑 Sommaire
 
 - [À propos](#-à-propos)
-- [École 42 — Core Curriculum](#-1-école-42--core-curriculum)
+- [École 42 | Core Curriculum](#-1-école-42--core-curriculum)
 - [Formations et certifications](#-2-formations-et-certifications)
 - [Projets personnels](#-3-projets-personnels)
 - [Hackathons et compétitions](#-4-hackathons-et-compétitions)
