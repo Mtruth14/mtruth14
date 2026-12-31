@@ -113,7 +113,7 @@ Série de projets pratiques permettant d'approfondir progressivement Python, des
 |---|---|---|---|
 | [Exam Rank 02](https://github.com/mtruth14/Exam-Rank-02) | Exercices pratiques de programmation et algorithmique. | C | ✅ Terminé |
 | [Exam Rank 03](https://github.com/mtruth14/Exam-Rank-03) | Exercices pratiques de programmation et algorithmique. | Python | ✅ Terminé |
-| [Exam Rank 04](https://github.com/mtruth14/Exam-Rank-04) | Exercices pratiques de programmation et algorithmique. | Python | |
+| [Exam Rank 04](https://github.com/mtruth14/Exam-Rank-04) | Exercices pratiques de programmation et algorithmique. | Python | ✅ Terminé|
 ---
 
 # 🎓 2. Formations et certifications
